@@ -5,5 +5,5 @@
 <p align="center"> <a href="https://rosegoth.straw.page" target="_blank">𝙎𝙩𝙧𝙖𝙬𝙥𝙖𝙜𝙚</a>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/%E2%99%A1-rosemary-CDB5EF" alt="Build Status" />
+  <img src="https://img.shields.io/badge/%E2%98%86-erisol-purple" alt="Build Status" />
 </p>
